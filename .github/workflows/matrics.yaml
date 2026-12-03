@@ -12,7 +12,6 @@ jobs:
       - uses: lowlighter/metrics@latest
         with:
           markdown: https://raw.githubusercontent.com/Numax-cz/Numax-cz/main/.github/template.md
-          markdown_cache: ./cache
           config_output: markdown
           template: markdown
           filename: README.md
