@@ -13,13 +13,12 @@
 
 ---
 
-<img src="https://github.com/Numax-cz/Numax-cz/blob/main/.cache/base.svg">
+![](metrics.base.svg)
 
 ---
 
-<img src="https://github.com/Numax-cz/Numax-cz/blob/main/.cache/isocalendar.svg">
+![](metrics.isocalendar.svg)
 
 ---
 
-<img src="https://github.com/Numax-cz/Numax-cz/blob/main/.cache/languages.svg">
-
+![](metrics.languages.svg)
