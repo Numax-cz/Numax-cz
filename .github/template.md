@@ -13,13 +13,12 @@
 
 ---
 
-<%- await embed(`base`, {base:"activity, community, repositories"}) %>
+![](metrics.base.svg)
 
 ---
 
-<%- await embed(`isocalendar`, {isocalendar:true, isocalendar_duration:"half-year", config_display:"large"}) %>
+![](metrics.isocalendar.svg)
 
 ---
 
-<%- await embed(`languages`, {languages:true, languages_details:"percentage, bytes-size", config_display:"large"}) %>
-
+![](metrics.languages.svg)
